@@ -1,5 +1,5 @@
 
-# Account
+# `/account`
 | Action           | URI              | Request Type | Required JSON field(s)                                               | Others                                        |
 |:---------------- |:---------------- |:------------:|:-------------------------------------------------------------------- | --------------------------------------------- |
 | Register         | `/register`      |     POST     | `username: <string>` <br> `mail: <string>` <br> `password: <string>` |                                               |
