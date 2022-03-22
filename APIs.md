@@ -1,11 +1,11 @@
 # /board
-| Action         |  Type  | Endpoint                 | Require login | Require JSON Body | Others     |
+| Action         |  Type  | Endpoint            | Require login | Require JSON Body | Others     |
 | -------------- |:------:| ------------------- |:-------------:|:-----------------:| ---------- |
-| Get all boards |  GET   | /                   |      Yes      |         -         | -          | 
-| Create a board   |  POST  | /                   |      Yes      |        Yes        | ADMIN only |
-| Delete a board   | DELETE | /{groupName}/{name} |      Yes      |         -         | ADMIN only |
+| Get all boards |  GET   | /                   |      Yes      |         -         | -          |
+| Create a board |  POST  | /                   |      Yes      |        Yes        | ADMIN only |
+| Delete a board | DELETE | /{groupName}/{name} |      Yes      |         -         | ADMIN only |
 
-## Get all board
+## Get all boards
 And she'll response a JSON list like:
 ```json=
 [
@@ -81,9 +81,9 @@ Example request body:
 ---
 
 # /topic
-| Action         | Type | URI        | Require login | Require JSON Body | Others          |
+| Action         | Type | Endpoint   | Require login | Require JSON Body | Others          |
 | -------------- |:----:| ---------- |:-------------:|:-----------------:| --------------- |
-| Get topics     | GET  | /{boardId} |      Yes      |         -         | Need parameters | 
+| Get topics     | GET  | /{boardId} |      Yes      |         -         | Need parameters |
 | Post new topic | POST | /{boardId} |      Yes      |        Yes        | -               |
 
 ## Get topics
@@ -141,11 +141,11 @@ For example, if you send a GET request to `http://api.your.site/topic/621f92302c
 ---
 
 # /post
-| Action               | Type | URI        | Require login | Require JSON Body | Others          |
+| Action               | Type | Endpoint   | Require login | Require JSON Body | Others          |
 | -------------------- |:----:| ---------- |:-------------:|:-----------------:| --------------- |
 | Get posts in a topic | GET  | /          |      Yes      |         -         | Need parameters |
 | Post a reply         | POST | /{topicId} |      Yes      |        Yes        | -               |
-| Edit a post          | PUT  | /{topicId} |      Yes      |        Yes        | -               | 
+| Edit a post          | PUT  | /{topicId} |      Yes      |        Yes        | -               |
 
 ## Get posts in a topic
 *WIP*
