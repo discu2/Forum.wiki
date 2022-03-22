@@ -1,5 +1,5 @@
 # /board
-| Action         |  Type  | URI                 | Require login | Require JSON Body | Others     |
+| Action         |  Type  | Endpoint                 | Require login | Require JSON Body | Others     |
 | -------------- |:------:| ------------------- |:-------------:|:-----------------:| ---------- |
 | Get all boards |  GET   | /                   |      Yes      |         -         | -          | 
 | Create a board   |  POST  | /                   |      Yes      |        Yes        | ADMIN only |
